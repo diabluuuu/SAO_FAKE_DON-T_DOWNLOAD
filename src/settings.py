@@ -8,8 +8,11 @@ MAX_DT = 0.05
 
 BASE_WIDTH = 320
 BASE_HEIGHT = 180
-WINDOW_WIDTH = 1280
-WINDOW_HEIGHT = 720
+SCREEN_WIDTH = 1280
+SCREEN_HEIGHT = 720
+WINDOW_WIDTH = SCREEN_WIDTH
+WINDOW_HEIGHT = SCREEN_HEIGHT
+FULLSCREEN_DEFAULT = True
 
 TILE_SIZE = 16
 
@@ -17,6 +20,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 ASSETS_DIR = os.path.join(BASE_DIR, "assets")
 MAP_PATH = os.path.join(DATA_DIR, "map_01.json")
+SAVE_PATH = os.path.join(DATA_DIR, "save.json")
 FONT_PATH = os.path.join(ASSETS_DIR, "fonts", "pixel.ttf")
 PLAYER_SHEET_PATH = os.path.join(ASSETS_DIR, "sprites", "player.png")
 
@@ -24,6 +28,13 @@ PLAYER_SPEED = 72
 PLAYER_FRAME_SIZE = (16, 16)
 PLAYER_MAX_HP = 100
 PLAYER_MAX_MP = 50
+PLAYER_DEFAULT_ATK = 10
+PLAYER_DEFAULT_DEFENSE = 5
+PLAYER_DEFAULT_LEVEL = 1
+PLAYER_DEFAULT_EXP = 0
+PLAYER_DEFAULT_GOLD = 0
+MAX_EQUIPPED_CHARMS = 3
+NOTIFICATION_DURATION = 2.0
 
 CAMERA_SMOOTHING = 10.0
 
@@ -68,6 +79,11 @@ KEYS_DOWN = (pygame.K_s, pygame.K_DOWN)
 KEYS_LEFT = (pygame.K_a, pygame.K_LEFT)
 KEYS_RIGHT = (pygame.K_d, pygame.K_RIGHT)
 KEYS_CONFIRM = (pygame.K_RETURN, pygame.K_KP_ENTER)
+KEYS_LOAD = (pygame.K_l,)
 KEYS_PAUSE = (pygame.K_ESCAPE, pygame.K_p)
+KEYS_SAVE = (pygame.K_F5,)
 KEYS_BACK = (pygame.K_BACKSPACE,)
+KEYS_MENU = (pygame.K_q, pygame.K_BACKSPACE)
+KEYS_RESTART = (pygame.K_r,)
 KEYS_QUIT = (pygame.K_ESCAPE,)
+KEYS_FULLSCREEN = (pygame.K_F11,)

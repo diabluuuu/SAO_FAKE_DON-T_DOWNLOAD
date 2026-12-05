@@ -1,0 +1,35 @@
+[
+  {
+    "id": "tiger_king",
+    "name": "Tieu Ho Vuong",
+    "rarity": "SSR",
+    "sprite": "assets/sprites/pets/tiger_king.png",
+    "atk_bonus": 5,
+    "speed_bonus": 0,
+    "skill_type": "fireball",
+    "skill_power": 15,
+    "cooldown": 2.5
+  },
+  {
+    "id": "slime_heal",
+    "name": "Slime Thuy Tinh",
+    "rarity": "R",
+    "sprite": "assets/sprites/pets/slime_heal.png",
+    "atk_bonus": 1,
+    "speed_bonus": 0,
+    "skill_type": "heal",
+    "skill_power": 8,
+    "cooldown": 4.0
+  },
+  {
+    "id": "wolf_swift",
+    "name": "Soi Gio Bac",
+    "rarity": "SR",
+    "sprite": "assets/sprites/pets/wolf_swift.png",
+    "atk_bonus": 3,
+    "speed_bonus": 18,
+    "skill_type": "wind_bolt",
+    "skill_power": 10,
+    "cooldown": 2.0
+  }
+]
